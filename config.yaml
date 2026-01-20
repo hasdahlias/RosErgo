@@ -1,0 +1,71 @@
+meta:
+  engine: 4.1.0
+units:
+  p: U+2
+points:
+  zones:
+    matrix:
+      rotate: -12
+      columns:
+        c1:
+          rows.r1.skip: true
+        c2:
+          rows.r1.skip: true
+        c3:
+          rows.r1.skip: true
+        c4:
+          rows.r1.skip: true
+        c5:
+          rows.r1.skip: true
+        thumb1:
+        thumb2:
+          rows.r4.skip: true
+          rows.r3.skip: true
+          rows.r5.skip: true
+        thumb3:
+          rows.r4.skip: true
+          rows.r5.skip: true
+          rows.r3.skip: true
+      rows:
+        r1:
+        r2:
+        r3:
+        r4:
+        r5:
+  mirror: &mirror
+    ref: matrix_thumb2_r5
+    distance: 3U
+outlines:
+  raw:
+    - what: rectangle
+      where: true
+      bound: false
+      size: [p, p]
+  k:
+    - what: rectangle
+      where: true
+      bound: false
+      size: [14, 14]
+  boardleft:
+    - what: polygon
+      operation: stack
+      points:
+        - ref: matrix_thumb3_r1
+          shift: [0.75U, -0.75U]
+        - ref: matrix_c1_r2
+          shift: [-0.75U, -1.25U]
+        - ref: matrix_c1_r5
+          shift: [-0.75U, 0.75U]
+        - ref: matrix_c5_r5
+          shift: [3.25U, 0.75U]
+      fillet: 2.5
+  boardlkeys:
+    - name: boardleft
+    - operation: subtract
+      name: k
+pcbs:
+cases:
+  top:
+    - what: outline
+      name: boardlkeys
+      extrude: 1.25
