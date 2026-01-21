@@ -15,12 +15,19 @@ points:
         c4:
           rows.r1.skip: true
         c5:
-          rows.r1.skip: true
-        thumb1:
+          key:
+            stagger: U
+          rows.r1.skip: false
+          rows.r5.skip: true
+        thumb4:
           rows.r1.skip: true
           rows.r2.skip: false
+          rows.r5.skip: true
+        thumb1:
+          rows.r1.skip: true
+          rows.r5.skip: true
         thumb2:
-          rows.r1.shift: [0,U]
+          rows.r1.shift: [-5,U]
           key.rotate: -90
           key.splay: -30
           rows.r2.skip: false
@@ -30,15 +37,13 @@ points:
         thumb3:
           key.rotate: -90
           rows.r3.skip: false
-          rows.r3.shift: [1U, 0]
+          rows.r3.shift: [1.10U, 0]
           rows.r2.skip: false
-          rows.r1.shift: [-U, 0]
-          rows.r2.shift: [0]
+          rows.r1.shift: [-1.15U, 0]
           rows.r4.skip: false
           rows.r5.skip: true
       rows:
         r1:
-          stagger: 1
         r2:
         r3:
         r4:
@@ -63,16 +68,16 @@ outlines:
       operation: stack
       points:
         - ref: matrix_thumb2_r2
-          shift: [-U, 0]
+          shift: [-U, -4]
         - ref: matrix_thumb3_r4
           shift: [3.7U, 10]
         - ref: matrix_c1_r2
           shift: [-0.75U, -1.25U]
         - ref: matrix_c1_r5
           shift: [-0.75U, 0.75U]
-        - ref: matrix_c5_r5
+        - ref: matrix_c5_r4
           shift: [3U, 10]
-      fillet: 2.5
+      fillet: 0
   boardlkeys:
     - name: boardleft
     - operation: subtract
