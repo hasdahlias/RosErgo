@@ -83,7 +83,7 @@ outlines:
       name: k
 pcbs:
 cases:
-  top:
+  top3d:
     - what: outline
       name: boardlkeys
-      extrude: 1.25
+      extrude: 0.8
