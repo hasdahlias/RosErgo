@@ -5,7 +5,6 @@ units:
 points:
   zones:
     matrix:
-      rotate: -12
       columns:
         c1:
           rows.r1.skip: true
@@ -18,23 +17,34 @@ points:
         c5:
           rows.r1.skip: true
         thumb1:
+          rows.r1.skip: true
+          rows.r2.skip: false
         thumb2:
+          rows.r1.shift: [0,U]
+          key.rotate: -90
+          key.splay: -30
+          rows.r2.skip: false
           rows.r4.skip: true
           rows.r3.skip: true
           rows.r5.skip: true
         thumb3:
-          rows.r4.skip: true
+          key.rotate: 90
+          rows.r3.skip: false
+          rows.r3.shift: [0, -3U]
+          rows.r2.skip: false
+          rows.r4.skip: false
+          rows.r4.shift: [0, 0]
           rows.r5.skip: true
-          rows.r3.skip: true
       rows:
         r1:
         r2:
         r3:
         r4:
         r5:
+
   mirror: &mirror
     ref: matrix_thumb2_r5
-    distance: 3U
+    distance: 5U
 outlines:
   raw:
     - what: rectangle
@@ -50,14 +60,14 @@ outlines:
     - what: polygon
       operation: stack
       points:
-        - ref: matrix_thumb3_r1
-          shift: [0.75U, -0.75U]
+        - ref: matrix_thumb3_r4
+          shift: [2U, -1.68U]
         - ref: matrix_c1_r2
           shift: [-0.75U, -1.25U]
         - ref: matrix_c1_r5
           shift: [-0.75U, 0.75U]
         - ref: matrix_c5_r5
-          shift: [3.25U, 0.75U]
+          shift: [4U, 7]
       fillet: 2.5
   boardlkeys:
     - name: boardleft
