@@ -10,6 +10,8 @@ points:
           rows.r1.skip: true
         c2:
           rows.r1.skip: true
+          key:
+            stagger: 0.5U
         c3:
           rows.r1.skip: true
         c4:
@@ -19,27 +21,24 @@ points:
             stagger: U
           rows.r1.skip: false
           rows.r5.skip: true
-        thumb4:
-          rows.r1.skip: true
-          rows.r2.skip: false
-          rows.r5.skip: true
         thumb1:
           rows.r1.skip: true
           rows.r5.skip: true
         thumb2:
-          rows.r1.shift: [-5,U]
+          rows.r1.shift: [-10,U]
           key.rotate: -90
           key.splay: -30
-          rows.r2.skip: false
+          rows.r2.skip: true
+          rows.r1.skip: true
           rows.r4.skip: true
           rows.r3.skip: true
           rows.r5.skip: true
         thumb3:
           key.rotate: -90
           rows.r3.skip: false
-          rows.r3.shift: [1.10U, 0]
+          rows.r3.shift: [0U, 0U]
           rows.r2.skip: false
-          rows.r1.shift: [-1.15U, 0]
+          rows.r1.shift: [-1.55U, -0.5U]
           rows.r4.skip: false
           rows.r5.skip: true
       rows:
@@ -67,16 +66,16 @@ outlines:
     - what: polygon
       operation: stack
       points:
-        - ref: matrix_thumb2_r2
-          shift: [-U, -4]
+        - ref: matrix_thumb3_r1
+          shift: [-10, 1.5U]
         - ref: matrix_thumb3_r4
-          shift: [3.7U, 10]
+          shift: [1.75U, -0.3U]
         - ref: matrix_c1_r2
-          shift: [-0.75U, -1.25U]
+          shift: [-0.55U, -1.25U]
         - ref: matrix_c1_r5
-          shift: [-0.75U, 0.75U]
+          shift: [-0.55U, 1U]
         - ref: matrix_c5_r4
-          shift: [3U, 10]
+          shift: [1.5U, 10]
       fillet: 0
   boardlkeys:
     - name: boardleft
